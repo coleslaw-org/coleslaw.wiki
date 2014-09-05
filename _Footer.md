@@ -1,0 +1,1 @@
+![Coleslaw Logo](https://raw.githubusercontent.com/redline6561/coleslaw/master/themes/hyde/css/logo_small.jpg)
