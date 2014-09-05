@@ -1,0 +1,12 @@
+The following sites are currently powered by *Coleslaw*:
+
+* [redlinernotes](http://redlinernotes.com/blog/)
+* [chip the glasses](http://chiptheglasses.com/)
+* [Grammarly tech blog](http://tech.grammarly.com/)
+* [kenan-bolukbasi.log](http://kenanb.com/)
+* [Nothing Really Matters](http://ironhead.xs4all.nl/)
+* [A year and a smile](http://blog.sjas.de/)
+* [Macrolet.net](http://blog.macrolet.net/)
+* [RANT EVAL BLOG LOOP](http://zerolength.com/)
+
+Feel free to add yours to the list!
