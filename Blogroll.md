@@ -8,5 +8,6 @@ The following sites are currently powered by *Coleslaw*:
 * [A year and a smile](http://blog.sjas.de/)
 * [Macrolet.net](http://blog.macrolet.net/)
 * [RANT EVAL BLOG LOOP](http://zerolength.com/)
+* [Lukas' blog](http://lukasepple.de/)
 
 Feel free to add yours to the list!
