@@ -9,5 +9,6 @@ The following sites are currently powered by *Coleslaw*:
 * [Macrolet.net](http://blog.macrolet.net/)
 * [RANT EVAL BLOG LOOP](http://zerolength.com/)
 * [Lukas' blog](http://lukasepple.de/)
+* [Misc ramblings, by rlazo](http://rlazo.github.io/)
 
 Feel free to add yours to the list!
