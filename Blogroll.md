@@ -6,7 +6,7 @@ The following sites are currently powered by *Coleslaw*:
 * [kenan-bolukbasi.log](http://kenanb.com/)
 * [Nothing Really Matters](http://ironhead.xs4all.nl/)
 * [A year and a smile](http://blog.sjas.de/)
-* [Macrolet.net](http://blog.macrolet.net/)
+* [(proclaim λ)](http://blog.macrolet.net/)
 * [RANT EVAL BLOG LOOP](http://zerolength.com/)
 * [Lukas' blog](http://lukasepple.de/)
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
