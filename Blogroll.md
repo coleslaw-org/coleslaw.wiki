@@ -10,5 +10,6 @@ The following sites are currently powered by *Coleslaw*:
 * [RANT EVAL BLOG LOOP](http://zerolength.com/)
 * [Lukas' blog](http://lukasepple.de/)
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
+* [ryu/blog](https://ryuslash.org/)
 
 Feel free to add yours to the list!
