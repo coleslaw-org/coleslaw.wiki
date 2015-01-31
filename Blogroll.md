@@ -11,5 +11,6 @@ The following sites are currently powered by *Coleslaw*:
 * [Lukas' blog](http://lukasepple.de/)
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
 * [ryu/blog](https://ryuslash.org/)
+* [style warning](http://www.stylewarning.com/blog/)
 
 Feel free to add yours to the list!
