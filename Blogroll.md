@@ -12,5 +12,6 @@ The following sites are currently powered by *Coleslaw*:
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
 * [ryu/blog](https://ryuslash.org/)
 * [style warning](http://www.stylewarning.com/blog/)
+* [Lingchao Xin's Blog](http://www.icocoa.me/)
 
 Feel free to add yours to the list!
