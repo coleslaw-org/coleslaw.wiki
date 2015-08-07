@@ -13,5 +13,6 @@ The following sites are currently powered by *Coleslaw*:
 * [ryu/blog](https://ryuslash.org/)
 * [style warning](http://www.stylewarning.com/blog/)
 * [Lingchao Xin's Blog](http://www.icocoa.me/)
+* [TBRSS Blog](https://tbrss.com/blog)
 
 Feel free to add yours to the list!
