@@ -14,5 +14,6 @@ The following sites are currently powered by *Coleslaw*:
 * [style warning](http://www.stylewarning.com/blog/)
 * [Lingchao Xin's Blog](http://www.icocoa.me/)
 * [TBRSS Blog](https://tbrss.com/blog)
+* [Matthias Wimmer's Blog](https://matthias.wimmer.name)
 
 Feel free to add yours to the list!
