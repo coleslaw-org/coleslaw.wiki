@@ -13,5 +13,6 @@ The following sites are currently powered by *Coleslaw*:
 * [Lingchao Xin's Blog](http://www.icocoa.me/)
 * [TBRSS Blog](https://tbrss.com/blog)
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
+* [0x7cc's Blog](https://0x7cc.net)
 
 Feel free to add yours to the list!
