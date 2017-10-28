@@ -1,6 +1,6 @@
 The following sites are currently powered by *Coleslaw*:
 
-* [redlinernotes](http://redlinernotes.com/blog/)
+* [redlinernotes](http://blog.kingcons.io/)
 * [chip the glasses](http://chiptheglasses.com/)
 * [Grammarly tech blog](http://tech.grammarly.com/)
 * [kenan-bolukbasi.log](http://kenanb.com/)
