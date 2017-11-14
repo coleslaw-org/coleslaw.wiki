@@ -14,5 +14,6 @@ The following sites are currently powered by *Coleslaw*:
 * [TBRSS Blog](https://tbrss.com/blog)
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
 * [0x7cc's Blog](https://0x7cc.net)
+* [(defun games ())](https://defungames.com)
 
 Feel free to add yours to the list!
