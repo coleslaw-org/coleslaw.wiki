@@ -10,7 +10,7 @@ The following sites are currently powered by *Coleslaw*:
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
 * [ryu/blog](https://ryuslash.org/)
 * [style warning](http://www.stylewarning.com/blog/)
-* [Lingchao Xin's Blog](https://lingchao.xin/)
+* [A coder @ work](https://lingchao.xin/)
 * [TBRSS Blog](https://tbrss.com/blog)
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
 * [0x7cc's Blog](https://0x7cc.net)
