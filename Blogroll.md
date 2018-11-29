@@ -15,5 +15,6 @@ The following sites are currently powered by *Coleslaw*:
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
 * [0x7cc's Blog](https://0x7cc.net)
 * [(defun games ())](https://defungames.com)
+* [Terra Nostra](https://terranostra.one/)
 
 Feel free to add yours to the list!
