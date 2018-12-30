@@ -1,6 +1,6 @@
 The following sites are currently powered by *Coleslaw*:
 
-* [equwal](http://truex.eu/)
+* [equwal](http://spensertruex.com/)
 * [redlinernotes](http://blog.kingcons.io/)
 * [chip the glasses](http://chiptheglasses.com/)
 * [Grammarly tech blog](http://tech.grammarly.com/)
