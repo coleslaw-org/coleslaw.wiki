@@ -1,7 +1,7 @@
 The following sites are currently powered by *Coleslaw*:
 
-* [Spenser Max Truex (equwal)](http://spensertruex.com/)
 * [redlinernotes](http://blog.kingcons.io/)
+* [Spenser Max Truex (equwal)](http://spensertruex.com/)
 * [chip the glasses](http://chiptheglasses.com/)
 * [Grammarly tech blog](http://tech.grammarly.com/)
 * [kenan-bolukbasi.log](http://kenanb.com/)
