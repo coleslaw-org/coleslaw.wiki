@@ -14,7 +14,6 @@ The following sites are currently powered by *Coleslaw*:
 * [A coder @ work](https://lingchao.xin/)
 * [TBRSS Blog](https://tbrss.com/blog)
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
-* [0x7cc's Blog](https://0x7cc.net)
 * [(defun games ())](https://defungames.com)
 * [Terra Nostra](https://terranostra.one/)
 * [TurtleWare](http://turtleware.eu/)
