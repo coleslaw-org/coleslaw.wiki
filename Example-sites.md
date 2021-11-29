@@ -6,7 +6,6 @@ The following sites are currently powered by *Coleslaw*:
 * [kenan-bolukbasi.log](http://kenanb.com/)
 * [(proclaim λ)](http://blog.macrolet.net/)
 * [Misc ramblings, by rlazo](http://rlazo.github.io/)
-* [ryu/blog](https://ryuslash.org/)
 * [style warning](http://www.stylewarning.com/blog/)
 * [Matthias Wimmer's Blog](https://matthias.wimmer.name)
 * [(defun games ())](https://defungames.com)
